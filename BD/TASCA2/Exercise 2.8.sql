@@ -1,0 +1,4 @@
+ALTER TABLE RENT
+    MODIFY COLUMN rent_id INT NOT NULL,
+    DROP PRIMARY KEY,
+    ADD PRIMARY KEY (client_id, equipment_id);

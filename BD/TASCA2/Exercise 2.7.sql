@@ -1,0 +1,2 @@
+ALTER TABLE EQUIPMENT
+    ADD CONSTRAINT uq_equipment_name UNIQUE (name);

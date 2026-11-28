@@ -1,0 +1,1 @@
+CREATE UNIQUE INDEX idx_uq_rent_client ON RENT (client_id);

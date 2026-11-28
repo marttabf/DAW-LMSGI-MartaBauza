@@ -1,0 +1,3 @@
+CREATE USER IF NOT EXISTS 'marta'@'localhost' IDENTIFIED BY 'GymPass2026!';
+GRANT SELECT, INSERT ON gym_rentals.EQUIPMENT TO 'marta'@'localhost';
+FLUSH PRIVILEGES;

@@ -1,0 +1,3 @@
+ALTER TABLE RENT
+    MODIFY COLUMN start_date DATETIME NOT NULL,
+    ADD CONSTRAINT chk_rent_start_time CHECK (TIME(start_date) BETWEEN '06:00:00' AND '21:00:00');

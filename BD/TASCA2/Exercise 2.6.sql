@@ -1,0 +1,2 @@
+ALTER TABLE CLIENT
+    DROP COLUMN phone_number;
